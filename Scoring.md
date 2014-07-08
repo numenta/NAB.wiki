@@ -1,5 +1,7 @@
 Scoring takes into accounts the various needs of a user of an anomaly detection system or product. You must produce timely alerts, not produce too many alerts, and be sensitive to the various weights that a given user puts on missing anomalies vs. getting false alarms.
 
+Each detector accumulates penalties as it is scored (Cost). A perfect detector will have 0 Cost for a given dataset. Those costs are defined by a user configurable [Cost Matrix](Cost-Matrix) and Lag and Spam penalties which are a function of the values in the Cost Matrix. (See confusion_matrix.py for the governing equations)
+
 The implementation of these rules exists in confusion_matrix.py. Below you'll find illustrations to help you understand scoring concepts like lag, the allowed window, the suppression window, and the transition window.
 
 ### Diagram Description
@@ -29,6 +31,14 @@ Finally you see at 4. there is another anomaly, however a long period of time (i
 ### Suppression and Lag
 
 ![Suppression and Lag](https://raw.githubusercontent.com/numenta/NAB/master/wiki/images/2%20-%20Suppression%20and%20Lag.png)
+
+Scenario: The same metric data as the previous example with different Detector behavior.
+
+Here we introduce the concepts of a Suppression Period and a Lag Penalty. Users of anomaly detection systems can only handle so many alerts. In fact, generating alerts to rapidly, can cause them to turn off pages, filter email, and miss important system errors. The Suppression Period is a user preference that says, after sending me an alert, how long should a detector wait before sending another? Put another way, what is the maximum frequency a detection system should alert a user? 
+
+In this scenario the user has selected to not get more than 1 alert every 2 hours. All detectors in the benchmark are required to adapt to this user preference. The detector here however has not just sent an alert at A. (a True Positive) but has persisted in sending alerts at B and C. These are unwanted, repetitive alerts and thus "Spam." There is a penalty for spam. It is equivalent to the penalty for one False Positive. Because it should be straight forward for a given detector to be updated to take this user preference into account, we only apply the penalty once per Suppression Period.
+
+Then at 4. we see another anomaly, however here the detector does not output an alert until D. This is less than optimal and so a small Lag Penalty is applied for every record the alert is late. The Lag penalty will never be greater than 1/2 of the cost of False Negative and, if the alert falls outside of the Allowed Window, the Lag Penalty will not be applied, only the full False Negative cost.
 
 ### Anomalous and Transition Periods
 
