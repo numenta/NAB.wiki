@@ -56,3 +56,10 @@ At 5. We see there is a return to a previously known normal, however as a New No
 
 ![A Complex Case](https://raw.githubusercontent.com/numenta/NAB/master/wiki/images/4%20-%20Complex%20Trend%20Case.png)
 
+Scenario: A metric is drifting out of the normal range for an extended period of time.
+
+Here we note that the Ground Truth of this anomaly begins at the start of 2. The Detector catches it after some time and incurs a small lag penalty, but not a False Negative penalty.
+
+After the user has been alerted once, the detector waits until the user defined Suppression Period has ended and then, because the anomaly is on-going, and a new normal has not established itself, alerts again. An ideal detector continues to alert a user if the anomaly is not dealt with.
+
+While it might be argued that a constant trend can be "normal" 1. in most real world cases it is a symptom of an ongoing problem and 2. no "normal" trends appear in the corpus. When we have encountered systems with normal trend behavior, it is almost always the case that this is displayed to an end user as a graph of the metric delta over time. All metrics in the corpus are absolute value as opposed to deltas.
