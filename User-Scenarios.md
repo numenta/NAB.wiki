@@ -17,6 +17,7 @@ User A works at a SaaS company in the operations department. She has thousands o
 Cost Matrix
 
 False Positive Penalty: 100
+
 False Negative Penalty: 50
 
 Scoring Window: 30 minutes
