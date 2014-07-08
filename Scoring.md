@@ -44,6 +44,14 @@ Then at 4. we see another anomaly, however here the detector does not output an 
 
 ![Anomalous and Transition Periods](https://raw.githubusercontent.com/numenta/NAB/master/wiki/images/3%20-%20Anomalous%20and%20Transition%20Periods.png)
 
+Scenario: A period of records is collectively considered anomalous. Following this period however a new normal behavior for the metric is encountered. Finally there is a return to the previous normal.
+
+Here we are adding in the concept of Transition Periods. This is period of ambiguity defined by a user preference related to the desired learning rate of a detector. 
+
+3. is a 2 hour window that a user has defined as acceptably ambiguous. All detectors dealing with time-series data need a certain amount of time to determine if a system is still in an anomalous state or has transitioned into a new normal period. During this period we relax the rules on False Positives. A user has acknowledged that this period is ambiguous so we do not penalize alerts during this period. The exception is if this period overlaps with a suppression period. Spam is always penalized.
+
+At 5. We see there is a return to a previously known normal, however as a New Normal had been established an optimal detector should still alert a user on this transition. Here the detector has and it is scored as a True Positive. There is no transition window during 6. because the old normal is known.
+
 ### A Complex Case
 
 ![A Complex Case](https://raw.githubusercontent.com/numenta/NAB/master/wiki/images/4%20-%20Complex%20Trend%20Case.png)
