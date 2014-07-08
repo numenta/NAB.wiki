@@ -1,4 +1,4 @@
-Scoring takes into accounts the various needs of a user of an anomaly detection system or product. You must produce timely alerts, not produce too many alerts, and be sensitive to the various weights that a given user puts on missing anomalies vs. getting false alarms.
+Scoring takes into accounts the various needs of a user of an anomaly detection system or product. You must produce timely alerts, not produce too many alerts, and be sensitive to the various weights that a given user puts on missing anomalies vs. getting false alarms. Under various [user scenarios](User-Scenarios) the detector with the lost cost across all datasets in the corpus is the best.
 
 Each detector accumulates penalties as it is scored (Cost). A perfect detector will have 0 Cost for a given dataset. Those costs are defined by a user configurable [Cost Matrix](Cost-Matrix) and Lag and Spam penalties which are a function of the values in the Cost Matrix. (See confusion_matrix.py for the governing equations)
 
