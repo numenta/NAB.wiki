@@ -10,13 +10,15 @@ A anomaly is something which deviates from normal behavior.
 
 You must have gef and plotly installed.
 
-Begin by opening one unlabeled dataset csv in Excel or OpenOffice. In addition, view that dataset by using the gef view tool.
+Begin by opening one unlabeled dataset csv in Excel or OpenOffice and save as a copy with your name appended to the csv file name in your folder under labeledData.
+
+e.g. unlabeledData/spikey_dataset.csv -> labeledData/john/spikey_dataset_john.csv 
+
+In addition, view that dataset by using the gef view tool.
 
     gef view unlabeledData/dataset.csv
 
-Visually inspect the data using both tools while following the guides below. Record labels in the csv file and save as a copy with your name appended to the csv file name in your folder under labeledData.
-
-e.g. unlabeledData/spikey_dataset.csv -> labeledData/john/spikey_dataset_john.csv
+Visually inspect the data using both tools while following the guides below. Record labels in the csv file and save frequently.
 
 #### Probationary Period
 
