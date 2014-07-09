@@ -34,6 +34,8 @@ For any record or period of records that you feel is anomalous in the dataset ma
 
 All other records should be labeled 0.0 (normal).
 
+At the point where a New Normal is established 
+
 #### Value anomalies
 
 A value which is distinct from all previously seen values is anomalous. 
@@ -71,3 +73,15 @@ Small changes over time which sum to either a pattern or value anomaly are anoma
 If a steady value begins to drift, such that no individual value is truly distinct from past values, but over time there is an obvious trend, the entire period of drift is anomalous.
 
 If an established pattern such as spikes with a regular interval begins to drift (the interval lengthens slowly) the entire period of drift is anomalous.
+
+#### New Normals
+
+If values enter a new, consistent range a new normal has been established.
+
+If a pattern changes into a new steady pattern a new normal has been established.
+
+##### Examples
+
+All previous values varies between 10.0 and 11.0 and then after **one record** begin varying between 15.0 and 16.0 continues that way for the rest of the dataset. As per Value Anomalies the transition is an anomaly. After some period of time the new regime is the new normal. 
+
+A pattern of three spikes every hour transitions to a pattern of two spikes every hour and continues in that fashion for the rest of the dataset. After the **second appearance** of the new pattern the new pattern is the new normal.
