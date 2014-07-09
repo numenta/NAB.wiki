@@ -1,16 +1,55 @@
-This document was provided to labelers of datasets for which details of underlying causes were not known. Only those periods which were agreed upon by multiple labelers as anomalous were used.
+This document was provided to labelers of datasets for which details of underlying causes were not known. Only those periods which were agreed upon by multiple labelers as anomalous were labeled anomalous. Periods of disagreement between labelers were labeled ambiguous. Datasets for which there was no agreement were discarded and do not appear in the corpus.
 
-Definition
+### Definition
 
 A anomaly is something which deviates from normal behavior.
 
-Probationary Period
+### Probationary Period
 
-Do not label any anomalies within the first 600 records of the dataset. These will not be scored. These records should all have the label 0.5.
+Do not label any anomalies within the first 600 records of the dataset. These will not be scored. These records should all have the label 0.5 (ambiguous).
 
-Dataset Body
+### Dataset Body
 
-For any record or period of records that you feel is anomalous in the dataset mark that record or series of records with a 1.0 in the 'label' column of the csv file.
+Begin scoring after the probationary period.
 
+For any record or period of records that you feel is anomalous in the dataset mark that record or series of records with a 1.0 (anomalous) in the 'label' column of the csv file.
 
-All other re
+All other records should be labeled 0.0 (normal).
+
+### Value anomalies
+
+A value which is distinct from all previously seen values is anomalous. 
+
+A value is distinct when it is reasonably different from close values.
+
+#### Examples
+
+If previously seen values fall between 30.0 and 60.0 and there is a value of 70.0 that would be distinct.
+
+If previously seen values fall between 30.0 and 35.0 and 60.0 and 65.0 a value of 40.0 would be distinct.
+
+If previously seen values fall between 0.01000 and 0.01005 and you see a value of 0.011 that would be distinct.
+
+### Pattern anomalies
+
+If there is a change in an established pattern of values that change is anomalous.
+
+#### Examples
+
+If there is a regular appearance of two spikes in value together and there is an unprecedented appearance of four spikes together that is anomalous.
+
+If there is a regular appearance of a spike at the same time every day and that spike changes in value (even to a value which has been seen previously in another context) that is anomalous.
+
+If there is a regular appearance of a spike at the same time every hour and a spike fails to appear at the expected time that is anomalous.
+
+### Composite anomalies
+
+Combinations of value and pattern anomalies are anomalous. 
+
+Small changes over time which sum to either a pattern or value anomaly are anomalous.
+
+#### Examples
+
+If a steady value begins to drift, such that no individual value is truly distinct from past values, but over time there is an obvious trend, the entire period of drift is anomalous.
+
+If an established pattern such as spikes with a regular interval begins to drift (the interval lengthens slowly) the entire period of drift is anomalous.
