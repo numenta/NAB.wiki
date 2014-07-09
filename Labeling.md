@@ -6,6 +6,8 @@ A anomaly is something which deviates from normal behavior.
 
 ### Guidelines
 
+The nature of this task involves ambiguity. When in doubt use your best judgement.
+
 #### Setup
 
 You must have gef and plotly installed.
