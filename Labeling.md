@@ -4,11 +4,13 @@ This document was provided to labelers of datasets for which details of underlyi
 
 A anomaly is something which deviates from normal behavior.
 
-### Probationary Period
+### Guidelines
+
+#### Probationary Period
 
 Do not label any anomalies within the first 600 records of the dataset. These will not be scored. These records should all have the label 0.5 (ambiguous).
 
-### Dataset Body
+#### Dataset Body
 
 Begin scoring after the probationary period.
 
@@ -16,13 +18,13 @@ For any record or period of records that you feel is anomalous in the dataset ma
 
 All other records should be labeled 0.0 (normal).
 
-### Value anomalies
+#### Value anomalies
 
 A value which is distinct from all previously seen values is anomalous. 
 
 A value is distinct when it is reasonably different from close values.
 
-#### Examples
+##### Examples
 
 If previously seen values fall between 30.0 and 60.0 and there is a value of 70.0 that would be distinct.
 
@@ -30,11 +32,11 @@ If previously seen values fall between 30.0 and 35.0 and 60.0 and 65.0 a value o
 
 If previously seen values fall between 0.01000 and 0.01005 and you see a value of 0.011 that would be distinct.
 
-### Pattern anomalies
+#### Pattern anomalies
 
 If there is a change in an established pattern of values that change is anomalous.
 
-#### Examples
+##### Examples
 
 If there is a regular appearance of two spikes in value together and there is an unprecedented appearance of four spikes together that is anomalous.
 
@@ -42,13 +44,13 @@ If there is a regular appearance of a spike at the same time every day and that 
 
 If there is a regular appearance of a spike at the same time every hour and a spike fails to appear at the expected time that is anomalous.
 
-### Composite anomalies
+#### Composite anomalies
 
 Combinations of value and pattern anomalies are anomalous. 
 
 Small changes over time which sum to either a pattern or value anomaly are anomalous.
 
-#### Examples
+##### Examples
 
 If a steady value begins to drift, such that no individual value is truly distinct from past values, but over time there is an obvious trend, the entire period of drift is anomalous.
 
