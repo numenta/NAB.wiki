@@ -34,7 +34,7 @@ For any record or period of records that you feel is anomalous in the dataset ma
 
 All other records should be labeled 0.0 (normal).
 
-At the point where a New Normal is established 
+At the point where a New Normal is established that record should be marked in the "notes" column with "TPB" (transition period begins). The label column should be 0.0. That point will be used during scoring, in combination with a user-profile specific time window, to define how quickly a detector should learn a new normal regime.
 
 #### Value anomalies
 
@@ -80,8 +80,12 @@ If values enter a new, consistent range a new normal has been established.
 
 If a pattern changes into a new steady pattern a new normal has been established.
 
+The beginning of a new normal regime should be marked in the "notes" column with "TPB" (transition period begins).
+
 ##### Examples
 
-All previous values varies between 10.0 and 11.0 and then after **one record** begin varying between 15.0 and 16.0 continues that way for the rest of the dataset. As per Value Anomalies the transition is an anomaly. After some period of time the new regime is the new normal. 
+All previous values vary between 10.0 and 11.0 and then after **one record** begin varying between 15.0 and 16.0 continues that way for the rest of the dataset. As per Value Anomalies the transition is an anomaly. After some period of time the new regime is the new normal. 
+
+All previous values vary between 20.0 and 40.0 and then after **a period of chaotic behavior** begin varying between 8.0 and 9.0. As per Value Anomalies the transition **period** is an anomalous. After some period of time the new regime is the new normal. 
 
 A pattern of three spikes every hour transitions to a pattern of two spikes every hour and continues in that fashion for the rest of the dataset. After the **second appearance** of the new pattern the new pattern is the new normal.
