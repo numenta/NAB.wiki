@@ -2,7 +2,7 @@ This document was provided to labelers of datasets for which details of underlyi
 
 ### Definition
 
-A anomaly is something which deviates from normal behavior.
+An anomaly is something which deviates from normal behavior.
 
 ### Guidelines
 
