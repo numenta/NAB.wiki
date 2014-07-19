@@ -1,4 +1,4 @@
-This document was provided to labelers of datasets for which details of underlying causes were not known. Only those periods which were agreed upon by multiple labelers as anomalous were labeled anomalous. Periods of disagreement between labelers were labeled ambiguous. Datasets for which there was no agreement were discarded and do not appear in the corpus.
+This document was provided to labelers of datasets for which details of the underlying causes were not known. Only those periods which were agreed upon by multiple labelers as anomalous were labeled anomalous. Periods of disagreement between labelers were labeled as ambiguous. Datasets for which there was no agreement were discarded and do not appear in the corpus.
 
 ### Definition
 
