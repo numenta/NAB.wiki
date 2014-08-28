@@ -10,8 +10,6 @@ The nature of this task involves ambiguity. When in doubt use your best judgemen
 
 #### Setup
 
-You must have gef and plotly installed.
-
 Begin by opening one unlabeled dataset csv in Excel or OpenOffice and save as a copy with your name appended to the csv file name in your folder under labeledData.
 
 e.g. unlabeledData/spikey_dataset.csv -> labeledData/john/spikey_dataset_john.csv 
