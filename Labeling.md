@@ -14,10 +14,6 @@ Begin by opening one unlabeled dataset csv in Excel or OpenOffice and save as a 
 
 e.g. unlabeledData/spikey_dataset.csv -> labeledData/john/spikey_dataset_john.csv 
 
-In addition, view that dataset by using the gef view tool.
-
-    gef view unlabeledData/dataset.csv
-
 Visually inspect the data using both tools while following the guides below. Record labels in the csv file and save frequently.
 
 #### Probationary Period
