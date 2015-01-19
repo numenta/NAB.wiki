@@ -1,6 +1,6 @@
 Welcome to the Numenta Anomaly Benchmark (NAB) wiki! Below are some documents to help you dive into NAB.
 
-##### [NAB Whitepaper](NAB paper v4 AL.docx)
+##### [NAB Whitepaper](NAB paper v4 AL.pdf)
 An in-depth guide to evrything NAB:
 
 - What are anomalies in real-time data?
@@ -13,5 +13,5 @@ An in-depth guide to evrything NAB:
 ##### [NAB Scoreboard](scoreboard temp)
 A ranking of the top anomaly detection algorithms
 
-##### [Anomaly Labeling Instructions](Anomaly Labeling Instructions v2 AL.docx)
+##### [Anomaly Labeling Instructions](Anomaly Labeling Instructions v2 AL.pdf)
 How to hand label raw time-series data for anomalies
