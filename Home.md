@@ -15,5 +15,5 @@ How to enter a custom detector to run NAB
 ##### [NAB Scoreboard](scoreboard temp)
 A ranking of the top anomaly detection algorithms
 
-##### [Anomaly Labeling Instructions](https://drive.google.com/a/numenta.com/file/d/0B1_XUjaAXeV3SEt1R1lFang1UEE/view?usp=sharing)
+##### [Anomaly Labeling Instructions](https://drive.google.com/a/numenta.com/file/d/0B1_XUjaAXeV3aFlMaFl5cWZSSms/view?usp=sharing)
 How to hand label raw time-series data for anomalies
