@@ -12,7 +12,7 @@ An in-depth guide to everything NAB:
 ##### [NAB Entry Diagram](https://drive.google.com/a/numenta.com/file/d/0B1_XUjaAXeV3a01Pb1BHZGh1T2s/view?usp=sharing)
 How to enter a custom detector to run NAB
 
-##### [NAB Scoreboard](scoreboard temp)
+##### [NAB Scoreboard](NAB Scoreboard)
 A ranking of the top anomaly detection algorithms submitted to NAB
 
 ##### [Anomaly Labeling Instructions](https://drive.google.com/a/numenta.com/file/d/0B1_XUjaAXeV3YlgwRXdsb3Voa1k/view?usp=sharing)
