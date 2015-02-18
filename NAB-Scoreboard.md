@@ -1,25 +1,31 @@
 ### NAB Scoreboards
 
-*Standard Profile*
+**Standard Profile**
 
-1. Numenta...... 18.0
+*Perfect Detector*... 34.0
 
-2. Skyline...... -5.23
+1. Numenta....... 18.0
 
-3. Random....... -27.4
+2. Skyline.......... -5.23
 
-*Reward low FP*
+3. Random........ -27.4
 
-1. Numenta...... 16.4
+**Reward low FP**
 
-2. Skyline...... -2.8
+*Perfect Detector*... 34.0
 
-3. Random....... -21.0
+1. Numenta....... 16.4
 
-*Reward low FN*
+2. Skyline.......... -2.8
 
-1. Numenta...... 15.4
+3. Random........ -21.0
 
-2. Skyline...... -17.4
+**Reward low FN**
 
-3. Random....... -22.1
+*Perfect Detector*... 34.0
+
+1. Numenta....... 15.4
+
+2. Skyline.......... -17.4
+
+3. Random........ -22.1
