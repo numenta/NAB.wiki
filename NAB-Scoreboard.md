@@ -2,7 +2,7 @@
 
 **Standard Profile**
 
-*Perfect Detector*... 34.0
+*Perfect Detector*... 43.0
 
 1. Numenta....... 18.0
 
@@ -12,7 +12,7 @@
 
 **Reward low FP**
 
-*Perfect Detector*... 34.0
+*Perfect Detector*... 43.0
 
 1. Numenta....... 16.4
 
@@ -22,7 +22,7 @@
 
 **Reward low FN**
 
-*Perfect Detector*... 34.0
+*Perfect Detector*... 43.0
 
 1. Numenta....... 15.4
 
