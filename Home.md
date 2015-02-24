@@ -1,6 +1,6 @@
 Welcome to the Numenta Anomaly Benchmark (NAB) wiki! Below are some documents to help you dive into NAB.
 
-##### [NAB Whitepaper](https://drive.google.com/a/numenta.com/file/d/0B1_XUjaAXeV3UWpacmJ1ZmtXVjQ/view?usp=sharing)
+##### [NAB Whitepaper](https://drive.google.com/a/numenta.com/file/d/0B1_XUjaAXeV3WkVsNk43emNXUzg/view?usp=sharing)
 An in-depth guide to everything NAB:
 - What are anomalies in real-time data?
 - NAB scoring details -- scoring metrics, function, profiles, etc.
