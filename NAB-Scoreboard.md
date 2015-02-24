@@ -2,30 +2,30 @@
 
 **Standard Profile**
 
-*Perfect Detector*... 43.0
+*Perfect Detector*... 45.0
 
-1. Numenta....... 18.0
+1. Numenta....... 20.0
 
-2. Skyline.......... -5.24
+2. Skyline.......... -5.87
 
-3. Random........ -27.4
+3. Random........ -25.9
 
 **Reward low FP**
 
-*Perfect Detector*... 43.0
+*Perfect Detector*... 45.0
 
-1. Numenta....... 16.4
+1. Numenta....... 18.4
 
-2. Skyline.......... -2.81
+2. Skyline.......... -2.23
 
-3. Random........ -21.0
+3. Random........ -22.0
 
 **Reward low FN**
 
-*Perfect Detector*... 43.0
+*Perfect Detector*... 45.0
 
-1. Numenta....... 15.4
+1. Numenta....... 17.3
 
-2. Skyline.......... -17.5
+2. Skyline.......... -18.4
 
-3. Random........ -22.4
+3. Random........ -20.4
