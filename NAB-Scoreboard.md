@@ -1,8 +1,8 @@
 ### NAB Scoreboards
 
-**Standard Profile**
+Below are the NAB scoring results as of v0.8.
 
-These are the NAB scoring results as of v0.8.
+**Standard Profile**
 
 *Perfect Detector*... 45.0
 
