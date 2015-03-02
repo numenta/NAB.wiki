@@ -2,6 +2,8 @@
 
 **Standard Profile**
 
+These are the NAB scoring results as of v0.8.
+
 *Perfect Detector*... 45.0
 
 1. Numenta....... 20.0
