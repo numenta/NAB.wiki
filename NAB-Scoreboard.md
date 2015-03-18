@@ -6,28 +6,28 @@ Below are the NAB scoring results as of v0.8.
 
 *Perfect Detector*... 88.0
 
-1. Numenta....... 65.0
+1. Numenta....... 64.0
 
-2. Skyline.......... 39.1
+2. Skyline.......... 38.1
 
-3. Random........ 19.1
+3. Random........ 18.1
 
 **Reward low FP**
 
 *Perfect Detector*... 88.0
 
-1. Numenta....... 63.4
+1. Numenta....... 62.4
 
-2. Skyline.......... 42.8
+2. Skyline.......... 41.8
 
-3. Random........ 23.0
+3. Random........ 22.0
 
 **Reward low FN**
 
 *Perfect Detector*... 88.0
 
-1. Numenta....... 62.3
+1. Numenta....... 61.3
 
-2. Skyline.......... 26.6
+2. Skyline.......... 25.6
 
-3. Random........ 24.6
+3. Random........ 23.6
