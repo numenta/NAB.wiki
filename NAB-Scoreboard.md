@@ -12,7 +12,7 @@ Below are the NAB scoring results as of v0.8.
 
 3. Random........ 18.1
 
-4. Constant.......... 0.0
+4. Constant......... 0.0
 
 **Reward low FP**
 
@@ -24,6 +24,8 @@ Below are the NAB scoring results as of v0.8.
 
 3. Random........ 22.0
 
+4. Constant......... 0.0
+
 **Reward low FN**
 
 *Perfect Detector*... 100.0
@@ -33,3 +35,5 @@ Below are the NAB scoring results as of v0.8.
 2. Skyline.......... 25.6
 
 3. Random........ 23.6
+
+4. Constant......... 0.0
