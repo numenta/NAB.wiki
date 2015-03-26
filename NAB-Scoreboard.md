@@ -22,7 +22,7 @@ Below are the NAB scoring results as of v0.8.
 
 2. Skyline.......... 32.1
 
-3. Random......... 0.0
+3. Random.......... 0.0
 
 4. Constant......... 0.0
 
