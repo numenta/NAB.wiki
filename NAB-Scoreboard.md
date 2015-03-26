@@ -4,7 +4,7 @@ Below are the NAB scoring results as of v0.8.
 
 **Standard Profile**
 
-*Perfect Detector*... 88.0
+*Perfect Detector*... 100.0
 
 1. Numenta....... 64.0
 
@@ -12,9 +12,11 @@ Below are the NAB scoring results as of v0.8.
 
 3. Random........ 18.1
 
+4. Constant...... 0.0
+
 **Reward low FP**
 
-*Perfect Detector*... 88.0
+*Perfect Detector*... 100.0
 
 1. Numenta....... 58.9
 
@@ -24,7 +26,7 @@ Below are the NAB scoring results as of v0.8.
 
 **Reward low FN**
 
-*Perfect Detector*... 88.0
+*Perfect Detector*... 100.0
 
 1. Numenta....... 61.3
 
