@@ -12,7 +12,7 @@ Below are the NAB scoring results as of v0.8.
 
 3. Random........ 18.1
 
-4. Constant........ 0.0
+4. Constant.......... 0.0
 
 **Reward low FP**
 
