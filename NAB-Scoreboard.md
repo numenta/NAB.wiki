@@ -16,7 +16,7 @@ Below are the NAB scoring results as of v0.8.
 
 *Perfect Detector*... 88.0
 
-1. Numenta....... 62.4
+1. Numenta....... 58.9
 
 2. Skyline.......... 41.8
 
