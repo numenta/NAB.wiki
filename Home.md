@@ -9,7 +9,7 @@ An in-depth guide to everything NAB:
 - Glossary
 - Anomaly identification and scoring examples
 
-##### [NAB Entry Diagram](https://drive.google.com/a/numenta.com/file/d/0B1_XUjaAXeV3a01Pb1BHZGh1T2s/view?usp=sharing)
+##### [NAB Entry Diagram](https://drive.google.com/a/numenta.com/file/d/0B1_XUjaAXeV3NmxhbEFtZVZ4TmM/view?usp=sharing)
 How to enter a custom detector to run NAB
 
 ##### [NAB Scoreboard](NAB Scoreboard)
