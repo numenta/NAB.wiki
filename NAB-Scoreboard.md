@@ -1,6 +1,6 @@
 # NAB Scoreboards
 
-## NAB v0.8 (<put SHA here>)
+## NAB v0.8 (put SHA here)
 
 | Detector | Version | Standard Profile | Reward Low FP | Reward Low FN |
 |----------|---------|------------------|---------------|---------------|
