@@ -24,21 +24,21 @@ For some files*, the function throws an error "Anom detection needs at least 2 p
 
 ## Converting AnomalyDetection results to NAB format
 
-NAB requires a CSV file with timestamp, value, anomaly_score, and label columns. Since AnomalyDetection identifies anomalies, rather than reporting a probability of their being anomalies or a raw score, we used a binary anomaly_score according to whether the points were flagged by AnomalyDetection as anomalous. The label column is also typically binary, indicating whether the points are true anomalies. The true anomalies and their durations are record in a JSON file. We  used the [jsonline](http://cran.r-project.org/web/packages/jsonlite/index.html) R package for handling the JSON. Labels were extracted and added to the dataframe as follows:
+NAB requires a CSV file with timestamp, value, anomaly_score, and label columns. Since AnomalyDetection identifies anomalies, rather than reporting a probability of their being anomalies or a raw score, we used a binary anomaly_score according to whether the points were flagged by AnomalyDetection as anomalous. The label column is also typically binary, indicating whether the points are true anomalies. The true anomalies and their durations are record in a JSON file. We  used the [jsonlite](http://cran.r-project.org/web/packages/jsonlite/index.html) R package for handling the JSON. Labels were extracted and added to the dataframe as follows:
 
     addLabels <- function(anomalyDataFrame, labelJSON, dataFile) {
         anomalyDataFrame$label = 0
-	labels <- fromJSON(labelJSON)
-	anomalyBounds <- labels[[dataFile]]
+        labels <- fromJSON(labelJSON)
+        anomalyBounds <- labels[[dataFile]]
 
-	if (length(anomalyBounds) != 0) {
-		for (i in 1:nrow(anomalyBounds)) {
-			lower <- anomalyBounds[i, 1]
-			upper <- anomalyBounds[i, 2]
-			idx <- anomalyDataFrame$timestamp>=lower & anomalyDataFrame$timestamp<=upper
-			anomalyDataFrame[idx,]$label = 1
-		}
-	}
+        if (length(anomalyBounds) != 0) {
+            for (i in 1:nrow(anomalyBounds)) {
+                lower <- anomalyBounds[i, 1]
+                upper <- anomalyBounds[i, 2]
+                idx <- anomalyDataFrame$timestamp>=lower & anomalyDataFrame$timestamp<=upper
+                anomalyDataFrame[idx,]$label = 1
+            }
+        }
 
 	return(anomalyDataFrame)
     }
