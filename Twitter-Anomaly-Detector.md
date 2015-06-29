@@ -49,7 +49,7 @@ With all columns added to the dataframe, `write.csv` lets us write the results t
 
 The results CSV file(s) were placed in NAB/results/twitter in categorical subdirectories. For the scoring to proceed, we first need baseline results to use for normalization. Thus running the entire NAB pipeline with the `baseline` detector is necessary. After, in the top level of NAB, we can run:
 
-    python run.py --score --normalize -d "baseline" "twitter"
+    python run.py --score --optimize --normalize -d baseline,twitter
 
 The final scores will be printed to the screen, and results for individual files will be found in the newly generated CSV files in the twitter directory. We obtained the following output:
 
