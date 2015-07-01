@@ -16,9 +16,11 @@ Now `nab_data` can be passed in to the AnomalyDetection functions:
 
     res <- AnomalyDetectionTs(nab_data, max_anoms=0.0008, direction='both', plot=FALSE)
 
-For some files*, the function throws an error "Anom detection needs at least 2 periods worth of data". One of the sources of this error is too large of a granularity in the timestamps of the data. To address this error, one can assume a fixed time interval between data, effectively ignoring the timestamps, and then manually set the period:
+or
 
-    res <- AnomalyDetectionVec(nab_data[,2], period=500, max_anoms=0.0008, direction='both', plot=FALSE)
+    res <- AnomalyDetectionVec(nab_data[,2], period=900, max_anoms=0.0008, direction='both', plot=FALSE)
+
+For some files*, the functions throw an error "Anom detection needs at least 2 periods worth of data". One of the sources of this error is too large of a granularity in the timestamps of the data. In this case, we treat the results as equivalent to finding no anomalies, which ultimately contributes 0 to the normalized final score.
 
 *This step was necessary for `realKnownCause/ambient_temperature_system_failure.csv` and `realAWSCloudwatch/iio_us-east-1_i-a2eb1cd9_NetworkIn.csv`.
 
@@ -51,15 +53,18 @@ The results CSV file(s) were placed in NAB/results/twitter in categorical subdir
 
     python run.py --score --optimize --normalize -d baseline,twitter
 
-The final scores will be printed to the screen, and results for individual files will be found in the newly generated CSV files in the twitter directory. We obtained the following output:
+The final scores will be printed to the screen, and results for individual files will be found in the newly generated CSV files in the twitter directory. We obtained the following output for AnomalyDetectionTs with `max_anoms=0.008`:
 
-    Final score for 'baseline_reward low FN rate' = 0.00
-    Final score for 'baseline_reward low FP rate' = 0.00
-    Final score for 'baseline_standard' = 0.00
     Final score for 'twitter_reward low FN rate' = 36.37
     Final score for 'twitter_reward low FP rate' = 27.59
     Final score for 'twitter_standard' = 32.97
 
+and the following output for AnomalyDetectionVec with `period=900`:
+
+    Final score for 'twitter_reward_low_FP_rate_scores' = 36.18
+    Final score for 'twitter_reward_low_FN_rate_scores' = 43.46
+    Final score for 'twitter_standard_scores' = 40.18
+
 ### Tuning the AnomalyDetection parameters
 
-The one parameter of significant consequence to the results of AnomalyDetection is `max_anoms`, which captures the maximum percent of data points that will be labelled as anomalous by the algorithm. Akin to the NAB optimization step, we tuned this parameter manually in search of the best final scores. We found a value of 0.0008 for `max_anoms` maximizes all three final scores (standard, low FP, low FN).
+The one parameter of significant consequence to the results of AnomalyDetectionTs is `max_anoms`, which captures the maximum percent of data points that will be labelled as anomalous by the algorithm. Akin to the NAB optimization step, we tuned this parameter manually in search of the best final scores. We found a value of 0.0008 for `max_anoms` maximizes all three final scores (standard, low FP, low FN). We then tuned the parameter `period` for AnomalyDetectionVec, which captures the length of the window within which trends should hold constant. We found a value of 900 for `period` maximizes all three final scores.
