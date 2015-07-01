@@ -59,7 +59,7 @@ The results CSV file(s) were placed in NAB/results/twitter in categorical subdir
 
     python run.py --score --optimize --normalize -d baseline,twitter
 
-The final scores will be printed to the screen, and results for individual files will be found in the newly generated CSV files in the twitter directory. We obtained the following output for AnomalyDetectionTs with `max_anoms=0.008`:
+The final scores will be printed to the screen, and results for individual files will be found in the newly generated CSV files in the twitter directory. We obtained the following output for AnomalyDetectionTs with `max_anoms=0.0008`:
 
     Final score for 'twitter_reward low FN rate' = 36.37
     Final score for 'twitter_reward low FP rate' = 27.59
