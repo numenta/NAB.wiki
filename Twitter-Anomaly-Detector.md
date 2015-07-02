@@ -57,9 +57,9 @@ With all columns added to the dataframe, `write.csv` lets us write the results t
 
 The results CSV file(s) were placed in NAB/results/twitter in categorical subdirectories. For the scoring to proceed, we first need baseline results to use for normalization. Thus running the entire NAB pipeline with the `baseline` detector is necessary. After, in the top level of NAB, we can run:
 
-    python run.py --score --optimize --normalize -d baseline,twitter
+    python run.py --optimize --score --normalize -d baseline,twitter
 
-The final scores will be printed to the screen, and results for individual files will be found in the newly generated CSV files in the twitter directory. We obtained the following output for AnomalyDetectionTs with `max_anoms=0.0008`:
+The final scores will be printed to the screen, and results for individual files will be written to CSV files in the twitter directory. We obtained the following output for AnomalyDetectionTs with `max_anoms=0.0008`:
 
     Final score for 'twitter_reward low FN rate' = 36.37
     Final score for 'twitter_reward low FP rate' = 27.59
@@ -73,4 +73,4 @@ and the following output for AnomalyDetectionVec with `period=900`:
 
 ### Tuning the AnomalyDetection parameters
 
-The one parameter of significant consequence to the results of AnomalyDetectionTs is `max_anoms`, which captures the maximum percent of data points that will be labelled as anomalous by the algorithm. Akin to the NAB optimization step, we tuned this parameter manually in search of the best final scores. We found a value of 0.0008 for `max_anoms` maximizes all three final scores (standard, low FP, low FN). We then tuned the parameter `period` for AnomalyDetectionVec, which captures the length of the window within which trends should hold constant. We found a value of 900 for `period` maximizes all three final scores.
+The one parameter of significant consequence to the results of AnomalyDetectionTs is `max_anoms`, which captures the maximum percent of data points that will be labelled as anomalous by the algorithm. Akin to the NAB optimization step, we tuned this parameter manually in search of the best final scores. We found a value of 0.0008 for `max_anoms` maximizes scores for all three NAB scoring profiles (standard, reward low FP, reward low FN). We then tuned the parameter `period` for AnomalyDetectionVec, which captures the length of the window within which trends should hold constant. We found a value of 900 for `period` maximizes all three final scores.
