@@ -1,5 +1,7 @@
 # NAB Scoreboards
 
+Higher is better. See the [NAB White Paper](https://github.com/numenta/NAB/wiki#nab-whitepaper) for details on scoring.
+
 ## NAB v0.8 (33e7f6a)
 
 | Detector | Version | Standard Profile | Reward Low FP | Reward Low FN |
