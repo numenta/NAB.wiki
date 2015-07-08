@@ -2,8 +2,6 @@
 
 Higher is better. See the [NAB White Paper](https://github.com/numenta/NAB/wiki#nab-whitepaper) for details on scoring.
 
-## NAB v0.8 (33e7f6a)
-
 | Detector      | Version | Standard Profile | Reward Low FP | Reward Low FN |
 |---------------|---------|------------------|---------------|---------------|
 | Perfect       | N/A     | 100.0            | 100.0         | 100.0         |
@@ -13,3 +11,5 @@ Higher is better. See the [NAB White Paper](https://github.com/numenta/NAB/wiki#
 | Twitter ADTs  | v1.0    | 33.0             | 27.6          | 36.4          |
 | Random        | N/A     | 20.6             | 3.87          | 31.9          |
 | Constant      | N/A     | 0.0              | 0.0           | 0.0           |
+
+*As of NAB v0.8 (33e7f6a)*
