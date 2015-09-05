@@ -13,3 +13,8 @@ Higher is better. Scores are normalized 0.0 (Constant detector) to 100.0 (Perfec
 | Constant      | N/A     | 0.0              | 0.0           | 0.0           |
 
 *As of NAB v0.8*
+
+For an algorithm to be used in practice it must run online as data is streaming in, and not in batch. It is necessary the algorithms are computationally efficient to process streaming data, i.e O(N). The following algorithms have been tested on NAB and do not meet this criteria:
+- [Lytics Anomalyzer](https://github.com/lytics/anomalyzer)
+  - Runs in O(N^2) because for each subsequent record the model retrains over all previous records.
+  - The author recommended using the detector within a moving window (250 records) to speed up the algorithm, yielding the following results: 4.42 on the standard profile, 2.39 for rewarding low FP, and 8.58 for rewarding low FN. However this still ran quite slow; e.g. running Anomalyzer on "realKnownCause/machine_temperature_system_failure.csv" took 52m0s, but only 4m39s for the HTM detector.
