@@ -9,7 +9,7 @@ An in-depth guide to everything NAB:
 - Glossary
 - Anomaly identification and scoring examples
 
-##### NAB Entry Points
+##### [NAB Entry Points](NAB Entry Points)
 How to enter a custom detector to run NAB
 - [Example with Twitter algorithm](Twitter Anomaly Detector)
 - [Diagram](https://drive.google.com/a/numenta.com/file/d/0B1_XUjaAXeV3NmxhbEFtZVZ4TmM/view?usp=sharing)
