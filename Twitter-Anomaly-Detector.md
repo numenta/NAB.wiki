@@ -4,6 +4,8 @@
 
 To evaluate AnomalyDetection, written in R, on NAB, written in Python, we have three options: port the R code into Python, use an interface from R to Python like rpy2, or use the R code for anomaly detection and the Python code for evaluating the results. We opted for the third option, following the guidelines of "Path 3" in [this NAB figure](https://drive.google.com/a/numenta.com/file/d/0B1_XUjaAXeV3NmxhbEFtZVZ4TmM/view?pli=1). Thus the task reduced to converting the NAB data files into structures as expected by AnomalyDetection, and then converting the output of AnomalyDetection into the results format required by NAB.
 
+**Please note this post reflects NAB v0.8 data and results. This will be updated with the release of v1.0.**
+
 ## Handling NAB datasets in R
 
 As specified in [the NAB whitepaper](https://drive.google.com/file/d/0B1_XUjaAXeV3dW1kX1B3VkYwOFE/view?usp=sharing), datasets in NAB are CSV files with a "timestamp" column and a "value" column. The values are floats or integers, and the timestamps are strings of the form `YYYY-mm-dd HH:MM:SS.s` (in Python notation). In R notation, the timestamps are of the form `%Y-%m-%d %H:%M:%OS`. R provides a `read.csv` function to load NAB data into a dataframe that AnomalyDetection can use. Converting the timestamps in the CSV file to the appropriate datatype in R requires a bit of subtlety. With the path to the CSV file stored in `dataFile`,
