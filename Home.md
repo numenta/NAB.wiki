@@ -12,9 +12,6 @@ How to enter a custom detector to run NAB
 - [Example with Twitter algorithm](Twitter Anomaly Detector)
 - [Diagram](https://drive.google.com/a/numenta.com/file/d/0B1_XUjaAXeV3NmxhbEFtZVZ4TmM/view?usp=sharing)
 
-##### [NAB Scoreboard](NAB Scoreboard)
-A ranking of the top anomaly detection algorithms submitted to NAB
-
 ##### [NAB Contributions Criteria](NAB Contributions Criteria)
 Details on contributing data, algorithms, code, or suggestions to NAB.
 
