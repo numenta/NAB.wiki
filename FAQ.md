@@ -14,10 +14,10 @@ See also: [Precision and Recall](http://en.wikipedia.org/wiki/Precision_and_reca
 It is okay for the metrics' counts to for different application profiles. For a given DUT, the optimization step calculates the best threshold -- i.e. likelihood value above which a data point is anomalous -- for each application profile, where the best threshold is that which maximizes the score. Thus, consider the application profile "Rewards Low FP Rate". The optimal threshold for this profile will likely be higher than that of the other profiles because then the DUT outputs fewer detections, which likely results in fewer FPs.
 
 #### What is this error I keep getting with path and/or file names?
-NAB steps will recurse through the data and results directories, so keeping any extra files there will cause errors. And folow the naming conventions explicitly!
+NAB steps will recurse through the data and results directories, so keeping any extra files there will cause errors. And follow the naming conventions explicitly!
 
 #### How can I test my own anomaly detection algorithm?
-Several options with step-by-step instructions and examples are detailed here in the wiki.
+Several options with step-by-step instructions and examples are detailed [here in the wiki](https://github.com/numenta/NAB/wiki/NAB%20Entry%20Points).
 
 #### I ran the detection step and my results files are different than those checked in. Did I do something wrong?
 Try running the scoring and normalization steps, which write additional columns to these files with the scores for each record. This is likely the difference.
