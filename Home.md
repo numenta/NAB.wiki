@@ -17,3 +17,5 @@ Details on contributing data, algorithms, code, or suggestions to NAB.
 
 ##### [Anomaly Labeling Instructions](https://drive.google.com/a/numenta.com/file/d/0B1_XUjaAXeV3YlgwRXdsb3Voa1k/view?usp=sharing)
 How to hand label raw time-series data for anomalies
+
+##### [FAQ](FAQ)
