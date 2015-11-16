@@ -30,4 +30,8 @@ Yes, but nothing that changes the resulting NAB scores. We want v1.0 to be stati
 ##### If you add data to NAB, won't the scores change?
 Yes, which is why we only add data (or make code changes affecting the scores) with new NAB versions. This way scores of a common NAB version are comparable. There is no time table yet for when we anticipate v2.0.
 
+##### How do you prevent overfitting? Can't I specifically tune my algorithm to perform well on NAB?
+We combat overfitting by including diverse data and anomalies in the dataset. And because the NAB dataset is designed to evaluate generalized anomaly detectors, it would be difficult to tune parameters specifically to the dataset. Yet this is one reason why we would love more data from the community!
 
+##### What types of data are included in NAB?
+Take a look at the [README in the data directory](https://github.com/numenta/NAB/tree/master/data#nab-data-corpus).
