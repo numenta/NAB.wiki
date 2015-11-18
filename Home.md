@@ -7,6 +7,10 @@ An in-depth guide to everything NAB:
 - Ground truth anomaly labels
 - Glossary of NAB terms
 
+##### [Reporting results with NAB](Reporting results with NAB)
+
+Guidelines on how to report your NAB results
+
 ##### [NAB Entry Points](NAB Entry Points)
 How to enter a custom detector to run NAB
 - [Example with Twitter algorithm](Twitter Anomaly Detector)
