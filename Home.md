@@ -12,7 +12,7 @@ How to enter a custom detector to run NAB
 - [Example with Twitter algorithm](Twitter Anomaly Detector)
 - [Diagram](https://drive.google.com/a/numenta.com/file/d/0B1_XUjaAXeV3NmxhbEFtZVZ4TmM/view?usp=sharing)
 
-In order for an algorithm to report NAB results, it must meet the following additional criteria:
+In order for a researcher to report NAB results on an algorithm, it must meet the following additional criteria:
 
 - Any sort of look ahead is not allowed. Detections by the algorithm must be made on the fly, one record at a time.
 
