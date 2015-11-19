@@ -12,10 +12,11 @@ In order for a researcher to report NAB results on an algorithm, it must meet th
 
 These rules are designed to simulate real-world real-time streaming scenarios. It is easy to "game" the system without following the above rules. Anyone reporting NAB results needs to convince the reader that the above criteria are met. A great way is to release your code as open source, or by documenting your process sufficiently so that someone else can replicate it.
 
-# Listing your results on the NAB leaderboard
-
-Results that meet the above criteria will be listed on the NAB leaderboard.  If a NAB user wants to have the results of their NAB runs posted in the NAB repository along with the other algorithms, the user should send an email to nab@numenta.org, attaching their final score results file, their name and/or affiliation, a link to the algorithm source code, and any other relevant information. A link or citation to any publication would be appreciated and will be included on the scoreboard.
-
 Please cite the ICMLA paper if you report your own NAB results in a paper or presentation. Please also send an email (ideally with PDF attached) to nab@numenta.org as we would appreciate hearing about it.
 
 Please also see [NAB Entry Points](NAB Entry Points) for instructions on how to run your algorithms on NAB.
+
+## Listing your results on the NAB leaderboard
+
+Results that meet the above criteria will be listed on the NAB leaderboard.  If a NAB user wants to have the results of their NAB runs posted in the NAB repository along with the other algorithms, the user should send an email to nab@numenta.org, attaching their final score results file, their name and/or affiliation, a link to the algorithm source code, and any other relevant information. A link or citation to any publication would be appreciated and will be included on the scoreboard.
+
