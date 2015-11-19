@@ -1,6 +1,6 @@
 # NAB Entry Points
 
-NAB allows users to test their detection algorithms in three ways: (1) creating a detector, (2) giving anomaly scores, and (3) giving detections. These methods are detailed below, and illustrated within the NAB pipeline in this [diagram](https://drive.google.com/a/numenta.com/file/d/0B1_XUjaAXeV3NmxhbEFtZVZ4TmM/view?usp=sharing). We also provide an [example of option 2](Twitter Anomaly Detector), which is how we ran the Twitter AnomalyDetection algorithms in NAB.
+NAB allows users to test their detection algorithms in three ways: (1) creating a detector, (2) giving anomaly scores, and (3) giving detections. These methods are detailed below, and illustrated within the NAB pipeline in this [diagram](https://drive.google.com/a/numenta.com/file/d/0B1_XUjaAXeV3NmxhbEFtZVZ4TmM/view?usp=sharing). We also provide an [example of option 2](Twitter Anomaly Detector), which is how we ran the Twitter AnomalyDetection algorithms in NAB.  Please also see [Reporting results with NAB](Reporting results with NAB).
 
 **Option 1**: Create a detector (e.g. named "alpha") by subclassing `AnomalyDetector` in [nab/detectors/base.py](https://github.com/numenta/NAB/blob/master/nab/detectors/base.py), with the code stored in nab/detectors/alpha/. We did this with the [Etsy Skyline algorithm](https://github.com/numenta/NAB/blob/master/nab/detectors/skyline/skyline_detector.py). With your detector added, simply run `python run.py -d alpha`.
 
