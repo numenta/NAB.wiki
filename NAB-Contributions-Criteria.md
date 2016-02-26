@@ -18,6 +18,10 @@ For an algorithm to be used in practice it must run online as data is streaming 
   - Runs in O(N^2) because for each subsequent record the model retrains over all previous records.
   - The author recommended using the detector within a moving window (250 records) to speed up the algorithm, yielding the following results: 4.42 on the standard profile, 2.39 for rewarding low FP, and 8.58 for rewarding low FN. However this still ran quite slow; e.g. running Anomalyzer on "realKnownCause/machine_temperature_system_failure.csv" took 52m0s, but only 4m39s for the HTM detector.
 
+We investigated some popular open-source algorithms to add to NAB, and have found the following unsuitable for streaming/online anomaly detection:
+- [Yahoo EGADS](https://github.com/yahoo/egads) separates time series modeling from anomaly detection. To detect anomalies EGADS compares the prediction error to a threshold, and it determines this threshold by scanning the whole data file. It may be possible to use a small part of EGADS to output a set of anomaly scores by simply outputting the prediction error, but this calls for a hardcoded threshold and is a significant departure from the algorithm.
+- [Netflix's "Robust Anomaly Detection" (RAD)](https://github.com/Netflix/Surus) uses Robust Principal Component Analysis (RPCA), which is not inherently aware of time. RAD applies RPCA to time series by chunking the data according to a seasonality that you specify, thus creating "time dimensions". The algorithm scans an entire time series, and then decides where the anomalies occurred.
+
 #### Code
 Want to suggest some changes to the NAB codebase? Submit an issue and/or pull request and we'll take a look.
 
