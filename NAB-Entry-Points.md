@@ -16,7 +16,7 @@ NAB allows users to test their detection algorithms in three ways: (1) creating 
                 alpha_Twitter_volume_AAPL.csv
                 ...
 
-Now running `python run.p -d alpha --optimize --score --normalize` will optimize the anomaly score threshold for your algorithm's detections, run the scoring algorithm, and normalize the raw scores to yield your final NAB scores.
+Now running `python run.py -d alpha --optimize --score --normalize` will optimize the anomaly score threshold for your algorithm's detections, run the scoring algorithm, and normalize the raw scores to yield your final NAB scores.
 
 **Option 3**: Give NAB the anomaly detections. This is a slight variation from Option 2, where now you need to manually enter threshold values in the [config/thresholds.json](https://github.com/numenta/NAB/blob/master/config/thresholds.json) for your detector. This is very straightforward: simply assign the threshold values for the application profiles to be a value less than the anomaly scores that are outputted by your algorithm. For example, your results files can have binary anomaly scores for each record, and the thresholds can all be 0.5; we did this with the Twitter ADVec detector.
 
