@@ -1,4 +1,4 @@
-Welcome to the Numenta Anomaly Benchmark (NAB) wiki! Below are some documents to help you dive into NAB. Please also take a look at [our open access journal paper on NAB and streaming anomaly detection](http://www.sciencedirect.com/science/article/pii/S0925231217309864) and the original [ICMLA conference publication on NAB](http://arxiv.org/abs/1510.03336).
+Welcome to the Numenta Anomaly Benchmark (NAB) wiki! Below are some documents to help you dive into NAB. Please also take a look at [our open access journal paper on NAB and streaming anomaly detection](https://numenta.com/neuroscience-research/research-publications/papers/unsupervised-real-time-anomaly-detection-for-streaming-data/) and the original [ICMLA conference publication on NAB](http://arxiv.org/abs/1510.03336).
 
 ##### [NAB Whitepaper](https://drive.google.com/file/d/0B1_XUjaAXeV3dW1kX1B3VkYwOFE/view?usp=sharing)
 An in-depth guide to everything NAB:
@@ -12,7 +12,7 @@ An in-depth guide to everything NAB:
 Guidelines on how to report your NAB results
 
 ##### [NAB Entry Points](NAB Entry Points)
-How to run NAB on a custom algorithm or detector
+How to run NAB on a custom algorithm or detector.
 - [Example with Twitter algorithm](Twitter Anomaly Detector)
 - [Diagram](https://drive.google.com/a/numenta.com/file/d/0B1_XUjaAXeV3NmxhbEFtZVZ4TmM/view?usp=sharing)
 
