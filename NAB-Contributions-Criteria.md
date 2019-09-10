@@ -1,4 +1,3 @@
-# NAB Contributions Criteria
 NAB is intended for the research community and we encourage your contributions and feedback!
 
 #### Data
