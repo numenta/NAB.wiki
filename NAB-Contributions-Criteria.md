@@ -1,7 +1,7 @@
 NAB is intended for the research community and we encourage your contributions and feedback!
 
 #### Data
-We're continuously adding data to NAB (in batches with the release of a new version) and welcome data you're willing to contribute. Specifically we're looking for data meeting the following criteria:
+We welcome data you're willing to contribute. Specifically we're looking for data meeting the following criteria:
 * real-world time-series data
 * >1000 records
 * labeled anomalies
