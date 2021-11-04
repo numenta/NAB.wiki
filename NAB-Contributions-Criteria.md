@@ -1,6 +1,6 @@
 NAB is intended for the research community and we encourage your contributions and feedback!
 
-Before your [pull requests](https://help.github.com/articles/using-pull-requests) can be reviewed by our team, you'll need to sign our [Contributor License](http://numenta.org/licenses/cl/).
+Before your [pull requests](https://help.github.com/articles/using-pull-requests) can be reviewed by our team, you'll need to sign our [Contributor License](https://numenta.com/contributor-license/).
 
 
 #### Data
