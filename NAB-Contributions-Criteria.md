@@ -25,8 +25,5 @@ We investigated some popular open-source algorithms to add to NAB, and have foun
 - [Netflix's "Robust Anomaly Detection" (RAD)](https://github.com/Netflix/Surus) uses Robust Principal Component Analysis (RPCA), which is not inherently aware of time. RAD applies RPCA to time series by chunking the data according to a seasonality that you specify, thus creating "time dimensions". The algorithm scans an entire time series, and then decides where the anomalies occurred.
 - [LinkedIn's luminol](https://github.com/linkedin/luminol) is a general time-series analysis toolkit, with several algorithms for anomaly detection. However, these algorithms run in batch, not streaming; they process an entire time-series and return the anomalous time windows after the fact.
 
-#### Code
-Want to suggest some changes to the NAB codebase? Submit an issue and/or pull request and we'll take a look.
-
 #### Comments/suggestions
-Email us: nab@numenta.org
+Want to suggest some changes to the NAB codebase? Submit an issue and/or pull request and we'll take a look.
