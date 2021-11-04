@@ -1,5 +1,8 @@
 NAB is intended for the research community and we encourage your contributions and feedback!
 
+Before your [pull requests](https://help.github.com/articles/using-pull-requests) can be reviewed by our team, you'll need to sign our [Contributor License](http://numenta.org/licenses/cl/).
+
+
 #### Data
 We welcome data you're willing to contribute. Specifically we're looking for data meeting the following criteria:
 * real-world time-series data
