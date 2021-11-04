@@ -26,4 +26,4 @@ We investigated some popular open-source algorithms to add to NAB, and have foun
 - [LinkedIn's luminol](https://github.com/linkedin/luminol) is a general time-series analysis toolkit, with several algorithms for anomaly detection. However, these algorithms run in batch, not streaming; they process an entire time-series and return the anomalous time windows after the fact.
 
 #### Comments/suggestions
-Want to suggest some changes to the NAB codebase? Submit an issue and/or pull request and we'll take a look.
+Want to suggest some changes to the NAB codebase? Submit an [issue](https://github.com/numenta/NAB/issues/new) and/or pull request and we'll take a look.
